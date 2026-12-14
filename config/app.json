@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Stellarflix",
+  "packageName": "com.stellarflix.view.anime.rafdev.id",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
